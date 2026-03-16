@@ -1,0 +1,18 @@
+[
+    {
+        "paciente": "Vagner",
+        "servico": "Consulta Geral",
+        "valor": 150.0
+    },
+    {
+        "paciente": "Ani",
+        "servico": "Cirurgia",
+        "valor": 500.0
+    },
+    {
+        "paciente": "Ani",
+        "servico": "Vacinação",
+        "valor": 80.0,
+        "data": "11/03/2026 21:44"
+    }
+]
